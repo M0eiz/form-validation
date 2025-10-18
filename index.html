@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Form Validation</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="box">
+      <h2>Shipping Address</h2>
+      <p>Avanti Kantumuchu</p>
+      <button id="changeAddressBtn">Change Address</button>
+    </div>
+
+    <div class="box">
+      <h2>Change Password</h2>
+      <form id="passwordForm">
+        <div class="input-group">
+          <input type="password" id="currentPassword" placeholder="Current Password" required />
+        </div>
+
+        <div class="input-group">
+          <input type="password" id="newPassword" placeholder="New Password" required />
+        </div>
+
+        <div class="input-group">
+          <input type="password" id="confirmPassword" placeholder="Confirm Password" required />
+        </div>
+
+        <button type="submit" id="changePasswordBtn">Change Password</button>
+      </form>
+      <p id="message"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
